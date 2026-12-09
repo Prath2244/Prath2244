@@ -84,9 +84,8 @@ Engineered a full-stack collaboration platform enabling teams to create workspac
 
 Achieved **91% multi-class classification accuracy** on raw EEG brain signals by applying Model-Agnostic Meta-Learning (MAML) for few-shot generalization, surpassing all baseline models evaluated. Reduced feature dimensionality by **~40%** using Recursive Feature Elimination (RFE), directly improving ROC-AUC and F1-score across all cross-validation folds.
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)](https://github.com/Prath2244)
+[![View Repo](https://img.shields.io/badge/GitHub-EEG--Based--Depression--Classification-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Prath2244/EEG-Based-Depression-Classification)
 
----
 
 ### 📰 Fake News Detection using ML & NLP
 *Scikit-learn · NLTK · TF-IDF*
